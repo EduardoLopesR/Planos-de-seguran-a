@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Planos de segurança da empresa TechProz</title>
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      color: #222;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    .header-conteudo, main, .footer-conteudo {
+      width: 100%;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 0 24px;
+      box-sizing: border-box;
+    }
+    header {
+      background: rgb(89, 52, 147);
+      color: #fff;
+      padding: 16px 0;
+    }
+    .header-conteudo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .logo { height: 48px; width: auto; display: block; }
+    .nome-empresa { font-size: 1.4rem; font-weight: bold; letter-spacing: 1px; }
+    main { flex: 1; padding-top: 24px; padding-bottom: 24px; }
+    footer {
+      background: #f0f0f0;
+      border-top: 1px solid #ccc;
+      color: #555;
+      font-size: 0.9rem;
+      text-align: center;
+      padding: 16px 0;
+    }
+    h1 { text-align: center; }
+    h2 { margin-top: 2rem; border-bottom: 2px solid #ddd; padding-bottom: 4px; }
+    .destaque { font-weight: bold; color: #b00020; }
+    table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+    th, td { border: 1px solid #ccc; padding: 8px 12px; text-align: left; }
+    th { background: #f0f0f0; }
+    section { 
+     background-color: coral;
+     border: 1px solid #ccc;
+     padding: 16px;
+     border-radius: 8px;   
+     margin-bottom: 24px;
+     }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="header-conteudo">
+           <img class="logo" src="images.jpg" alt="Logo TechProz"> 
+      <span class="nome-empresa">TechProz</span>
+    </div>
+  </header>
+
+  <main>
+
+  <h1>Planos de segurança da empresa TechProz</h1>
+
+  <section>
+    <h2>Autenticação multifator (MFA)</h2>
+    <p class="destaque">Prioridade máxima</p>
+    <p>Todos os funcionários deverão utilizar autenticação multifator para acessar os sistemas corporativos.</p>
+    <p>Além da senha, será exigida uma segunda confirmação de identidade, preferencialmente por aplicativo autenticador ou chave de segurança.</p>
+    <p><strong>Como funciona:</strong> mesmo que um invasor descubra a senha de um funcionário, ainda precisará superar uma segunda etapa de autenticação.</p>
+    <p><strong>Justificativa:</strong> diminui significativamente o risco de invasões causadas pelo roubo de credenciais. Será obrigatória principalmente para administradores, servidores, e-mails e acessos remotos.</p>
+  </section>
+
+  <section>
+    <h2>Política de senhas fortes</h2>
+    <p>Todos os funcionários deverão utilizar senhas longas, exclusivas e difíceis de adivinhar.</p>
+    <p>Regras:</p>
+    <ul>
+      <li>Utilizar senhas com pelo menos 16 caracteres, sempre que possível.</li>
+      <li>Nunca reutilizar a mesma senha em diferentes sistemas.</li>
+      <li>Não compartilhar senhas com colegas.</li>
+      <li>Utilizar um gerenciador corporativo de senhas.</li>
+      <li>Alterar imediatamente credenciais suspeitas ou comprometidas.</li>
+    </ul>
+    <p><strong>Justificativa:</strong> senhas fortes dificultam tentativas de acesso indevido. O gerenciador evita que os funcionários precisem memorizar ou reutilizar várias senhas.</p>
+  </section>
+
+  <section>
+    <h2>Controle de acesso por função (RBAC)</h2>
+    <p>A TechProz utilizará o modelo <em>Role-Based Access Control</em>, que concede permissões de acordo com a função de cada funcionário.</p>
+    <p>Exemplo:</p>
+    <table>
+      <thead>
+        <tr>
+          <th>Funcionário</th>
+          <th>Permissões</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Desenvolvedor</td>
+          <td>Acesso aos projetos necessários para desenvolvimento</td>
+        </tr>
+        <tr>
+          <td>Financeiro</td>
+          <td>Acesso aos dados financeiros</td>
+        </tr>
+        <tr>
+          <td>Recursos Humanos</td>
+          <td>Acesso aos dados dos funcionários</td>
+        </tr>
+        <tr>
+          <td>Administrador de TI</td>
+          <td>Acesso administrativo autorizado</td>
+        </tr>
+        <tr>
+          <td>Diretor</td>
+          <td>Acesso aos relatórios estratégicos</td>
+        </tr>
+      </tbody>
+    </table>
+    <p><strong>Regras adicionais:</strong></p>
+    <ul>
+      <li>Cada funcionário terá somente as permissões necessárias ao seu trabalho.</li>
+      <li>A concessão de acessos privilegiados dependerá de aprovação.</li>
+      <li>As permissões serão revisadas periodicamente.</li>
+      <li>Funcionários desligados terão seus acessos revogados imediatamente.</li>
+    </ul>
+    <p><strong>Justificativa:</strong> caso uma conta seja comprometida, o invasor terá acesso limitado, reduzindo os possíveis prejuízos.</p>
+  </section>
+
+  <section>
+    <h2>Criptografia de dados</h2>
+    <p>Todos os dados confidenciais deverão ser protegidos por criptografia.</p>
+    <p>Serão utilizadas duas modalidades:</p>
+    <ul>
+      <li><strong>Criptografia em trânsito:</strong> protege as informações durante a comunicação entre computadores, servidores e sistemas, utilizando protocolos seguros como TLS.</li>
+      <li><strong>Criptografia em repouso:</strong> protege os arquivos armazenados em servidores, computadores, bancos de dados e backups.</li>
+    </ul>
+    <p>As chaves criptográficas deverão ter acesso restrito e armazenamento protegido.</p>
+    <p><strong>Justificativa:</strong> mesmo que alguém consiga obter arquivos armazenados ou interceptar uma comunicação, a criptografia dificulta a leitura das informações sem a autorização necessária.</p>
+  </section>
+
+  <section>
+    <h2>Backups automáticos e recuperação de dados</h2>
+    <p class="destaque">Essencial contra perda de informações</p>
+    <p>A empresa realizará cópias de segurança automáticas de seus dados e projetos.</p>
+    <p>Nossa estratégia será baseada na regra 3-2-1:</p>
+    <ul>
+      <li>Manter três cópias dos dados.</li>
+      <li>Utilizar dois tipos diferentes de armazenamento.</li>
+      <li>Manter uma cópia isolada ou fora do ambiente principal.</li>
+    </ul>
+    <p>Além disso:</p>
+    <ul>
+      <li>Os backups serão criptografados.</li>
+      <li>O acesso aos backups será restrito.</li>
+      <li>Serão realizados testes periódicos de restauração.</li>
+      <li>Uma cópia deverá ser protegida contra alterações e exclusões indevidas.</li>
+    </ul>
+    <p><strong>Justificativa:</strong> em caso de ataque cibernético, falha técnica ou perda de arquivos, a empresa poderá recuperar suas informações sem depender exclusivamente dos sistemas afetados.</p>
+  </section>
+
+  <section>
+    <h2>Atualizações e correções de segurança</h2>
+    <p>Todos os computadores, servidores, aplicativos e sistemas operacionais deverão permanecer atualizados.</p>
+    <p>A equipe de TI deverá:</p>
+    <ul>
+      <li>Instalar atualizações de segurança.</li>
+      <li>Corrigir vulnerabilidades identificadas.</li>
+      <li>Monitorar softwares desatualizados.</li>
+      <li>Remover programas que não sejam mais utilizados.</li>
+      <li>Registrar e acompanhar correções pendentes.</li>
+    </ul>
+    <p><strong>Justificativa:</strong> softwares desatualizados podem apresentar falhas conhecidas que facilitam invasões. As atualizações reduzem essas vulnerabilidades.</p>
+  </section>
+
+  <section>
+    <h2>Antivírus corporativo e EDR</h2>
+    <p>A TechProz utilizará ferramentas de proteção de endpoints, incluindo antivírus corporativo e EDR (<em>Endpoint Detection and Response</em>).</p>
+    <p>Essas ferramentas serão responsáveis por:</p>
+    <ul>
+      <li>Identificar arquivos maliciosos.</li>
+      <li>Monitorar atividades suspeitas.</li>
+      <li>Alertar a equipe de segurança.</li>
+      <li>Isolar dispositivos comprometidos.</li>
+      <li>Ajudar na investigação de incidentes.</li>
+    </ul>
+    <p><strong>Justificativa:</strong> a proteção permite identificar ameaças nos computadores e servidores e agir antes que um problema se espalhe pela rede.</p>
+  </section>
+
+  <section>
+    <h2>Firewall e segmentação de rede</h2>
+    <p>A infraestrutura da TechProz contará com firewall corporativo e separação lógica das redes.</p>
+    <p>A rede será dividida em ambientes distintos:</p>
+    <ul>
+      <li>Rede administrativa.</li>
+      <li>Rede de funcionários.</li>
+      <li>Rede de servidores.</li>
+      <li>Rede de visitantes.</li>
+    </ul>
+    <p>O acesso entre esses ambientes será permitido somente quando necessário e autorizado.</p>
+    <p>O acesso remoto aos recursos internos exigirá VPN corporativa com autenticação multifator.</p>
+    <p><strong>Justificativa:</strong> a segmentação impede que um problema em um computador comprometa automaticamente todos os servidores e departamentos da empresa.</p>
+  </section>
+
+  <section>
+    <h2>Monitoramento contínuo e registros de atividades</h2>
+    <p>A empresa implementará monitoramento centralizado dos sistemas e servidores.</p>
+    <p>Serão registrados:</p>
+    <ul>
+      <li>Tentativas de login.</li>
+      <li>Acessos administrativos.</li>
+      <li>Alterações de permissões.</li>
+      <li>Atividades incomuns.</li>
+      <li>Eventos de segurança.</li>
+      <li>Falhas nos sistemas.</li>
+    </ul>
+    <p>A equipe responsável analisará alertas e investigará comportamentos suspeitos.</p>
+    <p><strong>Justificativa:</strong> permite identificar atividades anormais e detectar possíveis invasões com maior rapidez.</p>
+  </section>
+
+  <section>
+    <h2>Proteção contra phishing e ataques por e-mail</h2>
+    <p>Todos os e-mails corporativos deverão passar por filtros de segurança.</p>
+    <p>A empresa adotará:</p>
+    <ul>
+      <li>Filtros antispam e antiphishing.</li>
+      <li>Verificação de anexos.</li>
+      <li>Proteção contra arquivos maliciosos.</li>
+      <li>Autenticação de domínio por SPF, DKIM e DMARC.</li>
+      <li>Orientações para identificar mensagens fraudulentas.</li>
+    </ul>
+    <p>Os funcionários deverão confirmar solicitações incomuns de pagamentos, senhas ou informações confidenciais por outro canal confiável.</p>
+    <p><strong>Justificativa:</strong> muitos ataques começam com mensagens falsas que tentam enganar funcionários para obter informações ou acesso aos sistemas.</p>
+  </section>
+
+  <section>
+    <h2>11. Política para dispositivos pessoais e corporativos</h2>
+    <p>A TechProz estabelecerá regras para o uso de computadores, celulares e outros dispositivos.</p>
+    <p><strong>Dispositivos corporativos:</strong></p>
+    <ul>
+      <li>Deverão possuir proteção atualizada.</li>
+      <li>Terão bloqueio automático de tela.</li>
+      <li>Utilizarão criptografia.</li>
+      <li>Serão administrados pela equipe de TI.</li>
+      <li>Não poderão receber programas não autorizados.</li>
+    </ul>
+    <p><strong>Dispositivos pessoais:</strong></p>
+    <ul>
+      <li>Precisarão de autorização para acessar informações corporativas.</li>
+      <li>Deverão possuir bloqueio de tela e sistema atualizado.</li>
+      <li>Deverão utilizar autenticação multifator.</li>
+      <li>Terão acesso limitado aos recursos da empresa.</li>
+    </ul>
+    <p><strong>Justificativa:</strong> evita que dispositivos desprotegidos se tornem portas de entrada para ataques cibernéticos.</p>
+  </section>
+
+  <section>
+    <h2>Treinamento e conscientização dos funcionários</h2>
+    <p>Todos os colaboradores receberão treinamentos periódicos sobre segurança da informação.</p>
+    <p>Os treinamentos abordarão:</p>
+    <ul>
+      <li>Identificação de golpes e mensagens falsas.</li>
+      <li>Criação e proteção de senhas.</li>
+      <li>Uso correto dos dispositivos.</li>
+      <li>Proteção de dados confidenciais.</li>
+      <li>Cuidados ao compartilhar arquivos.</li>
+      <li>Comunicação de incidentes de segurança.</li>
+    </ul>
+    <p><strong>Justificativa:</strong> a tecnologia sozinha não é suficiente. Funcionários bem preparados ajudam a prevenir ataques causados por erros humanos.</p>
+  </section>
+
+  <section>
+    <h2>Procedimento de resposta a ataques cibernéticos</h2>
+    <p>Além dos métodos preventivos, a TechProz precisa saber como agir caso um ataque aconteça.</p>
+    <p>A empresa adotará quatro etapas:</p>
+    <ol>
+      <li>
+        <strong>Identificação e comunicação</strong>
+        <p>A equipe deverá identificar atividades suspeitas e comunicar imediatamente o setor de Segurança da Informação.</p>
+      </li>
+      <li>
+        <strong>Contenção</strong>
+        <p>A equipe técnica autorizada deverá isolar os equipamentos afetados, suspender credenciais comprometidas e limitar a propagação do incidente.</p>
+      </li>
+      <li>
+        <strong>Investigação e correção</strong>
+        <p>Analisar os registros, identificar a origem do problema, avaliar os dados afetados e corrigir as vulnerabilidades.</p>
+      </li>
+      <li>
+        <strong>Recuperação</strong>
+        <p>Restaurar os sistemas por meio de backups confiáveis, verificar sua integridade e acompanhar o funcionamento dos serviços.</p>
+      </li>
+    </ol>
+    <p><strong>Exemplo prático:</strong> se um funcionário perceber que sua conta corporativa foi acessada indevidamente, deverá comunicar imediatamente a equipe de TI. A equipe poderá bloquear temporariamente a conta, revogar sessões, redefinir as credenciais, verificar os registros de acesso e avaliar se houve exposição de dados.</p>
+    <p>A empresa também deverá documentar o ocorrido e implementar melhorias para evitar que o problema se repita.</p>
+  </section>
+
+  </main>
+
+  <footer>
+    <div class="footer-conteudo">
+      <p>&copy; 2026 TechProz. Todos os direitos reservados.</p>
+      <p>Planos de segurança da informação</p>
+    </div>
+  </footer>
+
+</body>
+</html>
